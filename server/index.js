@@ -14,7 +14,8 @@ import analyticsRoutes from './routes/analytics.js';
 
 ensureUploadsDir();
 initDb(false);
-startSlaCron();
+// Background SLA cron only makes sense on a long-running server, not serverless.
+if (!process.env.VERCEL) startSlaCron();
 
 const app = express();
 app.use(
@@ -67,10 +68,16 @@ app.use((err, req, res, _next) => {
   });
 });
 
-app.listen(PORT, () => {
-  console.log(`\n  ScanFix API running at http://localhost:${PORT}`);
-  console.log(`  AI Engine : ${getAiMode()}`);
-  console.log(`  Auth      : ${GOOGLE_CLIENT_ID ? 'Google OAuth 2.0 (Live)' : 'Local Google Picker (Set GOOGLE_CLIENT_ID for live OAuth)'}`);
-  console.log(`  Database  : ${getStorageMode()}`);
-  console.log(`  Media       : ${getMediaStorageMode()}\n`);
-});
+// On serverless (Vercel) the platform invokes the exported app directly,
+// so we must NOT bind a port there.
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`\n  ScanFix API running at http://localhost:${PORT}`);
+    console.log(`  AI Engine : ${getAiMode()}`);
+    console.log(`  Auth      : ${GOOGLE_CLIENT_ID ? 'Google OAuth 2.0 (Live)' : 'Local Google Picker (Set GOOGLE_CLIENT_ID for live OAuth)'}`);
+    console.log(`  Database  : ${getStorageMode()}`);
+    console.log(`  Media       : ${getMediaStorageMode()}\n`);
+  });
+}
+
+export default app;

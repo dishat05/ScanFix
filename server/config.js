@@ -8,8 +8,14 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 export const ROOT_DIR = path.resolve(__dirname, '..');
-export const UPLOADS_DIR = path.join(__dirname, 'uploads');
-export const DATA_DIR = path.join(__dirname, 'data');
+
+// Serverless hosts (Vercel) expose a read-only filesystem; only /tmp is writable.
+// Redirect runtime data & uploads there so writes succeed instead of throwing EROFS.
+const SERVERLESS = Boolean(process.env.VERCEL);
+const WRITABLE_DIR = SERVERLESS ? path.join('/tmp', 'scanfix') : __dirname;
+
+export const UPLOADS_DIR = path.join(WRITABLE_DIR, 'uploads');
+export const DATA_DIR = path.join(WRITABLE_DIR, 'data');
 export const DB_FILE = path.join(DATA_DIR, 'db.json');
 
 export const PORT = Number(process.env.PORT || 4000);
