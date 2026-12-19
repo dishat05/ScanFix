@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 130H800M0 260H800M0 390H800M160 0V520M320 0V520M480 0V520M640 0V520" stroke="#6ee7b7" stroke-width="1"/>
+  </g>
+  
+      <circle cx="400" cy="235" r="88" fill="#10b981" opacity="0.22"/>
+      <circle cx="400" cy="235" r="58" fill="#10b981"/>
+      <path d="M372 235L391 254L430 214" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M265 180L275 200L295 210L275 220L265 240L255 220L235 210L255 200Z" fill="#a7f3d0"/>
+      <path d="M535 160L542 175L557 182L542 189L535 204L528 189L513 182L528 175Z" fill="#6ee7b7"/>
+    
+  <rect width="800" height="520" fill="url(#vignette)"/>
+  <g transform="translate(28, 28)">
+    <rect width="192" height="38" rx="19" fill="#059669"/>
+    <text x="96" y="24" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="0.6">AFTER · VERIFIED</text>
+  </g>
+  <g transform="translate(32, 434)">
+    <text x="0" y="0" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">Area Sanitized & Inspection Complete</text>
+    <text x="0" y="30" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">Fresh liners installed · Verified by supervisor</text>
+  </g>
+</svg>

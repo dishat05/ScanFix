@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 130H800M0 260H800M0 390H800M160 0V520M320 0V520M480 0V520M640 0V520" stroke="#a78bfa" stroke-width="1"/>
+  </g>
+  
+      <rect x="230" y="220" width="340" height="90" rx="18" fill="#f1f5f9"/>
+      <rect x="260" y="110" width="14" height="115" rx="7" fill="#cbd5e1"/>
+      <rect x="526" y="110" width="14" height="115" rx="7" fill="#cbd5e1"/>
+      <circle cx="290" cy="265" r="10" fill="#22c55e"/>
+      <circle cx="330" cy="265" r="10" fill="#ef4444"/>
+      <circle cx="370" cy="265" r="10" fill="#ef4444" opacity="0.6"/>
+      <circle cx="410" cy="265" r="10" fill="#94a3b8"/>
+      <path d="M458 280L486 250M458 250L486 280" stroke="#e11d48" stroke-width="6" stroke-linecap="round"/>
+      <path d="M325 140 A110 110 0 0 1 475 140" stroke="#f87171" stroke-width="6" fill="none" stroke-dasharray="10 10"/>
+    
+  <rect width="800" height="520" fill="url(#vignette)"/>
+  <g transform="translate(28, 28)">
+    <rect width="192" height="38" rx="19" fill="#d97706"/>
+    <text x="96" y="24" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="0.6">BEFORE · FAULT</text>
+  </g>
+  <g transform="translate(32, 434)">
+    <text x="0" y="0" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">Access Point Offline (Red LOS LED)</text>
+    <text x="0" y="30" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">Block B · Computer Lab 1 · 38 systems impacted</text>
+  </g>
+</svg>

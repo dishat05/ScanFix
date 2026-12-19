@@ -1,0 +1,18 @@
+{
+  "name": "ScanFix — Campus Maintenance & Grievance Platform",
+  "short_name": "ScanFix",
+  "description": "AI-Powered, QR-Enabled Campus Maintenance & Grievance Resolution Platform (Dr. Bmn College Of Home Science)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

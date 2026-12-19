@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 130H800M0 260H800M0 390H800M160 0V520M320 0V520M480 0V520M640 0V520" stroke="#60a5fa" stroke-width="1"/>
+  </g>
+  
+      <rect x="170" y="95" width="460" height="28" rx="14" fill="#cbd5e1"/>
+      <rect x="345" y="123" width="110" height="105" rx="12" fill="#94a3b8"/>
+      <rect x="330" y="210" width="140" height="26" rx="8" fill="#e11d48"/>
+      <path d="M368 238 C355 275 385 295 368 320 C350 295 380 275 368 238Z" fill="#38bdf8"/>
+      <path d="M405 244 C392 290 425 320 405 348 C385 320 418 290 405 244Z" fill="#7dd3fc"/>
+      <path d="M442 238 C432 268 455 288 442 308 C429 288 452 268 442 238Z" fill="#38bdf8"/>
+      <ellipse cx="400" cy="368" rx="190" ry="26" fill="#0ea5e9" opacity="0.55"/>
+    
+  <rect width="800" height="520" fill="url(#vignette)"/>
+  <g transform="translate(28, 28)">
+    <rect width="192" height="38" rx="19" fill="#e11d48"/>
+    <text x="96" y="24" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="0.6">BEFORE · FAULT</text>
+  </g>
+  <g transform="translate(32, 434)">
+    <text x="0" y="0" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">Basin Drain Pipe Active Leak</text>
+    <text x="0" y="30" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">Block C · Girls Washroom 1F · Slip hazard reported</text>
+  </g>
+</svg>

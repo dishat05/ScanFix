@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 130H800M0 260H800M0 390H800M160 0V520M320 0V520M480 0V520M640 0V520" stroke="#34d399" stroke-width="1"/>
+  </g>
+  
+      <rect x="315" y="185" width="170" height="175" rx="16" fill="#64748b"/>
+      <rect x="300" y="170" width="200" height="22" rx="8" fill="#94a3b8"/>
+      <circle cx="360" cy="155" r="24" fill="#e2e8f0"/>
+      <circle cx="405" cy="142" r="26" fill="#cbd5e1"/>
+      <circle cx="445" cy="158" r="20" fill="#f1f5f9"/>
+      <path d="M350 112 Q355 95 348 80 M400 102 Q408 84 398 68 M445 118 Q452 98 442 82" stroke="#a3e635" stroke-width="5" stroke-linecap="round" fill="none"/>
+    
+  <rect width="800" height="520" fill="url(#vignette)"/>
+  <g transform="translate(28, 28)">
+    <rect width="192" height="38" rx="19" fill="#d97706"/>
+    <text x="96" y="24" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="0.6">BEFORE · FAULT</text>
+  </g>
+  <g transform="translate(32, 434)">
+    <text x="0" y="0" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">Sanitation & Overflowing Dustbin</text>
+    <text x="0" y="30" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">Block C · Girls Washroom 2F · Urgent housekeeping</text>
+  </g>
+</svg>

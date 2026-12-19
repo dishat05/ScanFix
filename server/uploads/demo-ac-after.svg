@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <g opacity="0.14">
+    <path d="M0 130H800M0 260H800M0 390H800M160 0V520M320 0V520M480 0V520M640 0V520" stroke="#34d399" stroke-width="1"/>
+  </g>
+  
+      <rect x="190" y="120" width="420" height="125" rx="18" fill="#f8fafc"/>
+      <rect x="220" y="205" width="360" height="16" rx="4" fill="#10b981"/>
+      <circle cx="555" cy="160" r="9" fill="#10b981"/>
+      <text x="240" y="168" fill="#065f46" font-family="monospace" font-size="22" font-weight="700">OK · 22°C</text>
+      <path d="M260 270 Q310 305 360 270 M400 270 Q450 305 500 270" stroke="#5eead4" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <circle cx="400" cy="340" r="24" fill="#10b981"/>
+      <path d="M388 340L396 348L413 331" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    
+  <rect width="800" height="520" fill="url(#vignette)"/>
+  <g transform="translate(28, 28)">
+    <rect width="192" height="38" rx="19" fill="#059669"/>
+    <text x="96" y="24" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="0.6">AFTER · VERIFIED</text>
+  </g>
+  <g transform="translate(32, 434)">
+    <text x="0" y="0" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">AC Filter Cleaned & Drain Cleared</text>
+    <text x="0" y="30" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">Cooling at 22°C · Zero condensation leak</text>
+  </g>
+</svg>
